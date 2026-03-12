@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Project: Project Template
-# Title: Project Template Main Class ----
+# Project: OC Flood
+# Title: Orange County Flood Dataset (OCFlood) Main Class ----
 # Author: Dr. Kostas Alexandridis, GISP
 # Date: January 2026
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -235,9 +235,9 @@ class DualOutput:
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # Define the main class ----
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-class ClassTemplate:
+class OCFL:
     """
-    A class containing functions and methods for the Project Template.
+    A class containing functions and methods for the Orange County Flood Dataset (OCFlood) project.
     Attributes:
         None
     Methods:
@@ -334,8 +334,8 @@ class ClassTemplate:
                 step = "Part 0: General Data Processing"
                 desc = "General data processing and analysis (default)."
 
-        # Import the ocup_metadata json file
-        metadata_file = os.path.join(os.getcwd(), "metadata", "ocup_metadata.json")
+        # Import the ocfl_metadata json file
+        metadata_file = os.path.join(os.getcwd(), "metadata", "ocfl_metadata.json")
         if not os.path.exists(metadata_file):
             raise FileNotFoundError(f"Metadata file not found: {metadata_file}")
         

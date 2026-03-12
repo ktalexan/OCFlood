@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Project: Project Template
+# Project: OC Flood
 # Part 1: Raw Data Processing ----
 # Author: Dr. Kostas Alexandridis, GISP
 # Version: 2026.1, Date: January 2026
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-print("\nProject Template: Part 1 - Raw Data Processing\n")
+print("\nOC Flood: Part 1 - Raw Data Processing\n")
 
 
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -19,7 +19,7 @@ import datetime
 import pytz
 import pandas as pd
 from dotenv import load_dotenv
-from classTemplate import ClassTemplate
+from scripts.ocfl import OCFL
 
 # Load environment variables from .env file
 load_dotenv()
